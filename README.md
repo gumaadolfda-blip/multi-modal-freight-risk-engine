@@ -90,9 +90,6 @@ multi-modal-freight-risk-engine/
         ├── executive_briefing.md
         └── model_benchmarks.json
 ```
-````[cite: 44]
+````
 
 ---
-
-### One Quick Check Before We Build the App
-Notice in **Step 5** of the notebook that `preprocessor` is referenced inside `Pipeline([("prep", preprocessor), ("model", estimator)])` even though the `ColumnTransformer` definition cell isn't shown in the saved JSON snippet. When we build the Streamlit app next, should we load the pre-scored `freight_risk_engine/artifacts/scored_shipments.csv` and `model_benchmarks.json` directly for instant rendering plus allow interactive what-if scenario scoring?
